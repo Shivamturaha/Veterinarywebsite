@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veterinary Clinic</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="demo.css" />
+  </head>
+  <body class="mt-0">
+    <!--Header-->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #daac00;">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+            <img src="/images/Logo.png" class="img-fluid" alt="logoimg" style="width:120px;" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-5 mb-2 mb-lg-0 ms-5 gap-5">
+            <li class="nav-item">
+              <a class="nav-link text-white px-2 px-lg-3" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white px-2 px-lg-3" aria-current="page" href="#">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white px-2 px-lg-3" aria-current="page" href="#">Service</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white px-2 px-lg-3" aria-current="page" href="#">Contact</a>
+            </li>
+          </ul>
+          <form class="d-flex mt-3 mt-lg-0 ms-lg-2 ms-1" role="search">
+            <input
+              class="form-control rounded-0"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+              style="background-color: #fcc302; border: #fcc302;"
+              />
+              <button class="btn rounded-0" type="submit" style="background-color: #00bec9;">
+                <i class="fa-solid fa-magnifying-glass text-white"></i>
+              </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    
+    <!--Hero Section-->
+    <section class="py-5" style="background-color: #fcc302;">
+       <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6 order-lg-1 order-2 text-center text-lg-start mt-4 mt-lg-0">
+                <h1 class="fw-semibold display-4 text-white">First I wanted to be a veterinarian</h1>
+                <p class="fw-normal lead text-white mt-3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Esse repellendus eveniet quae doloribus a, ullam consequatur est nobis. Eligendi, incidunt!</p>
+                <div class="mt-4 hero-btn">
+                <button class="btn text-white me-2 me-md-3 px-4 py-2 rounded-1" style="background-color: #00bec9; border: #00bec9;">Contact Us</button>
+                <button class="btn text-white px-4 py-2 rounded-1 mt-2 mt-md-0" style="background-color: #fcc302; border: 2px solid #ffffff">Our Services</button>
+                </div>
+            </div>
+            <div class="col-lg-6 order-lg-2 order-1 text-center">
+            <img src="/images/Dogimg.png" alt="Dogimg" class="img-fluid" style="max-width: 100%; height: auto;" />
+            </div>
+       </div>
+    </section>
+
+    <!--Section 2-->
+    <section class="bg-white py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-1 order-2 text-center text-lg-start mt-4 mt-lg-0">
+                    <h1 class="fw-semibold display-5" style="color:#313131;">As a veterinarian and lover of animals.</h1>
+                    <p class="mt-3 fs-5" style="color:#6d6d6d;">Lorem Ipsum available but the majoty
+                        suffered alteration in some form, by
+                        humour randomised words.</p>
+                        <button class="btn rounded-1 text-white mt-3 px-4" style="background-color: #fcc302;">Our Services</button>
+                </div>
+                <div class="col-lg-6 order-lg-2 order-1 text-center">
+                    <div class="positioned-container">
+                      <img src="/images/section2dog.png" class="img-fluid w-100 h-100 object-fit-cover" alt="sec2dog">
+                      <div class="positioned-overlay w-100 h-100 rounded-0"></div>
+                      <div class="position-absolute top-50 start-50 translate-middle d-flex justify-content-center align-items-center
+                          bg-white rounded-circle play-btn" style="width:65px; height:65px;">
+                        <i class="fa-regular fa-circle-play" style="font-size:2rem; color:#fcc302;"></i>
+                      </div>
+                    </div>
+                </div>
+          </div>
+        </div>
+    </section>
+
+    <!--Section 3-->
+    <section style="background-color: #fcc302;" class="py-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <div class="text-center mb-5">
+                <h2 class="fw-bold text-white display-4">Title Here</h2>
+                <p class="fw-normal text-white mt-3 fs-5">
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iste, libero aut voluptate ipsa maiores tempore quas fugit non eum ex.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="row g-5 justify-content-center">
+            <div class="col-md-6 col-lg-4 col-xl-3">
+              <div class="card border-0 bg-transparent h-100">
+                <img src="/images/section3-1.png" class="img-fluid rounded-0" alt="sec3-1">
+                <div class="card-body text-center d-flex flex-column">
+                  <h5 class="card-title mt-4 fw-semibold text-white">Veterinarian</h5>
+                  <p class="card-text mt-2 fw-normal text-white flex-grow-1">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus, non!</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3">
+              <div class="card border-0 bg-transparent h-100">
+                <img src="/images/section3-2.png" class="img-fluid rounded-0" alt="sec3-2">
+                <div class="card-body text-center d-flex flex-column">
+                  <h5 class="card-title mt-4 fw-semibold text-white">Vaccination Care</h5>
+                  <p class="card-text mt-2 fw-normal text-white flex-grow-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, debitis.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xl-3">
+              <div class="card border-0 bg-transparent h-100">
+                <img src="/images/section3-3.png" class="img-fluid rounded-0"  alt="sec3-3">
+                <div class="card-body text-center d-flex flex-column">
+                  <h5 class="card-title mt-4 fw-semibold text-white">Dental Care</h5>
+                  <p class="card-text mt-2 fw-normal text-white flex-grow-1">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Autem, eius?</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!--Section 4-->
+    <section class="bg-white py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-1 order-2 text-center mt-4 mt-lg-0">
+                    <div class="positioned-container">
+                      <img src="/images/section4dog.png" class="img-fluid w-100" alt="sec4dog">
+                      <div class="positioned-overlay h-100 w-100"></div>
+                      <div class="position-absolute top-50 start-50 translate-middle d-flex justify-content-center align-items-center
+                          bg-white rounded-circle play-btn" style="width:65px; height:65px;">
+                        <i class="fa-regular fa-circle-play" style="font-size:2rem; color:#fcc302;"></i>
+                      </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-2 order-1 text-center text-lg-start mt-4 mt-lg-0">
+                    <h1 class="fw-semibold display-5" style="color:#313131;">As a veterinarian and lover of animals.</h1>
+                    <p class="mt-3 fs-5" style="color:#6d6d6d;">Lorem Ipsum available but the majoty
+                        suffered alteration in some form, by
+                        humour randomised words.</p>
+                        <button class="btn rounded-0 text-white mt-3 px-4" style="background-color: #fcc302;">Our Services</button>
+                </div>
+          </div>
+        </div>
+    </section>
+
+    <!--Section 5-->
+    <section style="background-color: #fcc302;" class="py-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <div class="text-center mb-5">
+                <h2 class="fw-bold text-white display-4">Title Here</h2>
+                <p class="fw-normal text-white mt-3 fs-5">
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iste, libero aut voluptate ipsa maiores tempore quas fugit non eum ex.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="row g-5 justify-content-center">
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+              <div class="card border-0 bg-transparent h-100">
+                <img src="/images/section5-1.png" class="img-fluid rounded-0" alt="sec5-1">
+                <div class="card-body text-center d-flex flex-column">
+                  <h5 class="card-title mt-3 mb-2 fw-semibold text-white">
+                    <span class="position-relative price-old">$50</span> $30
+                  </h5>
+                  <button class="btn mt-3 rounded-5 text-white" style="background-color: #00bec9;">Buy Now</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+              <div class="card border-0 bg-transparent h-100">
+                <img src="/images/section5-2.png" class="img-fluid rounded-0" alt="sec5-2">
+                <div class="card-body text-center d-flex flex-column">
+                  <h5 class="card-title mt-3 mb-2 fw-semibold text-white">
+                    <span class="text-decoration-line-through">$40</span> $25
+                  </h5>
+                  <button class="btn mt-3 rounded-5 text-white" style="background-color: #00bec9;">Buy Now</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+              <div class="card border-0 bg-transparent h-100">
+                <img src="/images/section5-3.png" class="img-fluid rounded-0" alt="sec5-3">
+                <div class="card-body text-center d-flex flex-column">
+                  <h5 class="card-title mt-3 mb-2 fw-semibold text-white">
+                    <span class="text-decoration-line-through">$45</span> $20
+                  </h5>
+                  <button class="btn mt-3 rounded-5 text-white" style="background-color: #00bec9;">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!--Section 6-->
+    <section class="bg-white py-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-11">
+              <div class="text-center mb-5"> 
+                <h2 class="fw-bold display-4" style="color:#313131;">The vetcare team</h2>
+                <p class="fw-normal mt-3 fs-5" style="color:#6d6d6d;">
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iste, libero aut voluptate ipsa maiores tempore quas fugit non eum ex.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="row g-4 justify-content-center">
+            <div class="col-md-6 col-lg-4">
+              <div class="card border-0 h-100">
+                <img src="/images/section6  (1).png" class="img-fluid rounded-0" alt="team1">
+                <div class="card-body text-center d-flex flex-column">
+                  <h5 class="card-title mt-4 fw-semibold" style="color:#313131;">Jennifer Mullen</h5>
+                  <p class="card-text mt-2 fw-normal" style="color:#6d6d6d;">VETERINARY</p>
+                  <div class="mt-3 d-flex justify-content-center gap-3">
+                    <i class="fa-brands fa-instagram me-3 fs-5" style="color:#6d6d6d;"></i>
+                    <i class="fa-brands fa-facebook me-3 fs-5" style="color:#6d6d6d;"></i>
+                    <i class="fa-brands fa-twitter me-3 fs-5" style="color:#6d6d6d;"></i>
+                    <i class="fa-brands fa-whatsapp fs-5" style="color:#6d6d6d;"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card border-0 h-100">
+                <img src="/images/section6 (2).png" class="img-fluid rounded-0" alt="team2">
+                <div class="card-body text-center d-flex flex-column">
+                  <h5 class="card-title mt-4 fw-semibold" style="color:#313131;">Sheeren Collins</h5>
+                  <p class="card-text mt-2 fw-normal" style="color:#6d6d6d;">ADMINISTRATION</p>
+                  <div class="mt-3 d-flex justify-content-center gap-3">
+                    <i class="fa-brands fa-instagram me-3 fs-5" style="color:#6d6d6d;"></i>
+                    <i class="fa-brands fa-facebook me-3 fs-5" style="color:#6d6d6d;"></i>
+                    <i class="fa-brands fa-twitter me-3 fs-5" style="color:#6d6d6d;"></i>
+                    <i class="fa-brands fa-whatsapp fs-5" style="color:#6d6d6d;"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card border-0 h-100">
+                <img src="/images/section6 (3).png" class="img-fluid rounded-0" alt="team3">
+                <div class="card-body text-center d-flex flex-column">
+                  <h5 class="card-title mt-4 fw-semibold" style="color:#313131;">Jennifer Mullen</h5>
+                  <p class="card-text mt-2 fw-normal" style="color:#6d6d6d;">VETERINARY</p>
+                  <div class="mt-3 d-flex justify-content-center gap-3">
+                    <i class="fa-brands fa-instagram me-3 fs-5" style="color: #6d6d6d;"></i>
+                    <i class="fa-brands fa-facebook me-3 fs-5" style="color: #6d6d6d;"></i>
+                    <i class="fa-brands fa-twitter me-3 fs-5" style="color:#6d6d6d;"></i>
+                    <i class="fa-brands fa-whatsapp fs-5" style="color:#6d6d6d;"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!--Section 7-->
+    <section class="py-5 text-white position-relative text-center"
+                style="background-image: url('/images/section7img.png'); 
+                background-size: cover; 
+                background-position: center;">
+    <div class="position-absolute top-0 start-0 w-100 h-100 opacity-50 rounded" style="background-color: #fcc302;"></div>   
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-12 col-md-4 mb-4">
+            <div class="p-4 stats-box">
+              <i class="fa-solid fa-heart-circle-plus display-6"></i>
+              <h4 class="mt-3 fw-bold">+34793</h4>
+              <p class="fw-bold">Happy Clients</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 mb-4">
+            <div class="p-4">
+              <i class="fa-solid fa-stethoscope display-6"></i>
+              <h4 class="mt-3 fw-bold">+45382</h4>
+              <p class="fw-bold">Departament</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 mb-4">
+            <div class="p-4">
+              <i class="fa-solid fa-syringe display-6"></i>
+              <h4 class="mt-3 fw-bold">+54762</h4>
+              <p class="fw-bold">Vaccinations</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Section 8-->
+    <section class="bg-white py-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-11">
+              <div class="text-center mb-5">
+                <h2 class="fw-bold display-4" style="color:#313131;">Recent Posts</h2>
+                <p class="fw-normal mt-3 fs-5" style="color:#6d6d6d;">
+                   Lorem Ipsum available, but the majority have
+                   suffered alteration in some form.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="row g-4 justify-content-center">
+            <div class="col-md-6 col-lg-4">
+              <div class="card rounded-0 h-100">
+                <img src="/images/section8-1.png" class="card-img-top rounded-0" alt="post1">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-semibold" style="color:#313131;">As a veterinarian and lover of animals</h5>
+                  <a href="#" class="text-decoration-none mt-auto" style="color: #49d0d8;">FEBRUARY 09, 2020</a>
+                  <p class="card-text flex-grow-1">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Libero, molestiae?</p>
+                  <a href="#" class="text-decoration-none mt-auto" style="color: #49d0d8;">Read More+</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card rounded-0 h-100">
+                <img src="/images/section8-2.png" class="card-img-top rounded-0" alt="post2">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-semibold" style="color:#313131;">As a veterinarian and lover of animals</h5>
+                  <a href="#" class="text-decoration-none mt-auto" style="color: #49d0d8;">FEBRUARY 10, 2020</a>
+                  <p class="card-text flex-grow-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium, possimus?</p>
+                  <a href="#" class="text-decoration-none mt-auto" style="color: #49d0d8;">Read More+</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card rounded-0 h-100">
+                <img src="/images/section8-3.png" class="card-img-top rounded-0" alt="post3">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-semibold" style="color:#313131;">As a veterinarian and lover of animals</h5>
+                  <a href="#" class="text-decoration-none mt-auto" style="color: #49d0d8;">FEBRUARY 11, 2020</a>
+                  <p class="card-text flex-grow-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis, nobis.</p>
+                  <a href="#" class="text-decoration-none mt-auto" style="color: #49d0d8;">Read More+</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+    
+    <!--Footer-->
+    <footer style="background-color: #343434" class="py-5">
+     <div class="container">
+      <div class="row g-4">
+          <div class="col-lg-3 col-md-6 text-white text-center text-md-start">
+             <h4 class="mb-3">About</h4>
+             <ul class="list-unstyled">
+              <li class="mb-2">History</li>
+              <li class="mb-2">Our Team</li>
+              <li class="mb-2">Brand Guidelines</li>
+              <li class="mb-2">Terms & Condition</li>
+              <li>Privacy Policy</li>
+             </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 text-white text-center text-md-start">
+             <h4 class="mb-3">Services</h4>
+             <ul class="list-unstyled">
+              <li class="mb-2">How to Order</li>
+              <li class="mb-2">Our Product</li>
+              <li class="mb-2">Order Status</li>
+              <li class="mb-2">Promo</li>
+              <li>Payment Method</li>
+             </ul>
+          </div>
+          <div class="col-lg-5 text-white text-center text-md-end">
+             <h4 class="mb-3">Title Here</h4>
+             <p class="mb-3">Lorem Ipsum available, but the majorit</p>
+             <form class="d-flex justify-content-center justify-content-md-end mb-3">
+                <input
+                  class="form-control rounded-0 w-100"
+                  type="search"
+                  aria-label="Search"
+                  style="background-color: #fcc302; border: #fcc302;"
+                  />
+                <button class="btn rounded-0" type="submit" style="background-color: #00bec9;">
+                  <i class="fa-solid fa-paper-plane text-white"></i>
+                </button>
+             </form>
+            <div class="d-flex justify-content-center justify-content-md-end">
+              <i class="fa-brands fa-instagram text-white fs-4 me-3"></i>
+              <i class="fa-brands fa-facebook text-white fs-4 me-3"></i>
+              <i class="fa-brands fa-twitter text-white fs-4 me-3"></i>
+              <i class="fa-brands fa-whatsapp text-white fs-4"></i>
+            </div>
+          </div>
+      </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
+

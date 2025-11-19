@@ -1,0 +1,107 @@
+* {
+  font-family: "Poppins", "Montserrat", sans-serif;
+}
+
+@media (min-width: 992px) {
+  .positioned-container {
+    max-width: 100% !important;
+  }
+}
+
+/*Navbar*/
+@media (max-width: 768px) {
+  nav form {
+    width: 100%;
+  }
+  nav form input {
+    width: 100% !important;
+  }
+}
+
+/*Hero Section*/
+@media (max-width: 576px) {
+  .hero-btn button {
+    width: 100%;
+    margin: 5px 0 !important;
+  }
+}
+@media (max-width: 576px) {
+  .hero-btn {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/*Section 5*/
+@media (max-width: 576px) {
+  .price-old::after {
+    left: 0;
+    width: 100%;
+  }
+}
+
+/*Section7*/
+@media (max-width: 576px) {
+  .stats-box i {
+    margin-bottom: 5px;
+  }
+  .stats-box {
+    padding: 10px 0;
+  }
+}
+
+/*Footer*/
+@media (max-width: 992px) {
+  footer input {
+    width: 100% !important;
+  }
+}
+@media (max-width: 576px) {
+  footer input {
+    width: 100% !important;
+  }
+}
+
+/* Minimal CSS - Only for specific fixes */
+.positioned-container {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+}
+.positioned-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #fcc302;
+  opacity: 0.35;
+}
+
+.price-old {
+  position: relative;
+  display: inline-block;
+  text-decoration: line-through;
+  margin-right: 8px;
+}
+
+/* NAVBAR FIX */
+.navbar-toggler {
+  border-color: #fff;
+}
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* SECTION 2 & 4 VIDEO OVERLAY FIX */
+.ratio > img {
+  object-fit: cover;
+}
+
+/* TEAM ICONS FIX */
+.team-icons i {
+  margin: 0 10px;
+  font-size: 1.3rem;
+}
